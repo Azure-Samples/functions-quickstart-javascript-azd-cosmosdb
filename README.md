@@ -61,8 +61,8 @@ This serverless architecture enables highly scalable, event-driven processing wi
 ### Prerequisites
 
 - [Node.js 20+](https://nodejs.org/en/download/)
-- [Azure Functions Core Tools](https://docs.microsoft.com/azure/azure-functions/functions-run-local#install-the-azure-functions-core-tools)
-- [Azure Developer CLI (azd)](https://docs.microsoft.com/azure/developer/azure-developer-cli/install-azd)
+- [Azure Functions Core Tools](https://learn.microsoft.com/azure/azure-functions/functions-run-local#install-the-azure-functions-core-tools)
+- [Azure Developer CLI (azd)](https://learn.microsoft.com/azure/developer/azure-developer-cli/install-azd)
 - [Azurite](https://github.com/Azure/Azurite)
 - An Azure subscription
 
@@ -218,7 +218,7 @@ If you deploy with `vnetEnabled=true`, all access to Cosmos DB is restricted to 
 
 ## Resources
 
-- [Azure Functions Documentation](https://docs.microsoft.com/azure/azure-functions/)
-- [Azure Functions JavaScript Developer Guide](https://docs.microsoft.com/azure/azure-functions/functions-reference-node)
-- [Cosmos DB Documentation](https://docs.microsoft.com/azure/cosmos-db/)
-- [Azure Developer CLI Documentation](https://docs.microsoft.com/azure/developer/azure-developer-cli/)
+- [Azure Functions Documentation](https://learn.microsoft.com/azure/azure-functions/)
+- [Azure Functions JavaScript Developer Guide](https://learn.microsoft.com/azure/azure-functions/functions-reference-node)
+- [Cosmos DB Documentation](https://learn.microsoft.com/azure/cosmos-db/)
+- [Azure Developer CLI Documentation](https://learn.microsoft.com/azure/developer/azure-developer-cli/)
